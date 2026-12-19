@@ -1,8 +1,9 @@
 {
   "mobile": {
-    "version": "0.9.59",
-    "url": "https://github.com/ttttdiva/huggingface-sync/releases/download/v0.9.59/hf-sync.apk",
-    "notes": "v0.9.59 リリース",
-    "date": "2026-12-11"
+    "version": "0.9.60",
+    "url": "https://github.com/ttttdiva/huggingface-sync/releases/download/v0.9.60/hf-sync.apk",
+    "notes": "v0.9.60 リリース",
+    "date": "2026-12-19",
+    "bytes": 85676608
   }
 }
